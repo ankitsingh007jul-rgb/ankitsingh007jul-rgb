@@ -17,7 +17,7 @@
 
 ## `01 / ABOUT ME`
 
-Hey! I'm **Ankit Singh**, a third-year **B.Tech Computer and Communication Engineering** student at **Manipal University Jaipur** (2024–2028, CGPA: **7.64/10**) based in Jaipur, Rajasthan.
+Hey! I'm **Ankit Singh**, a third-year **B.Tech Computer and Communication Engineering** student at **Manipal University Jaipur** (2024–2028) based in Jaipur, Rajasthan.
 
 - Inventor/applicant on a published patent application for **LibraSmart** (`Application No. 202611085336`)
 - Building REST APIs, SQLite/database-backed applications, and LLM-integrated tools
