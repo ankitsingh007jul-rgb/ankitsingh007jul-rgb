@@ -1,3 +1,4 @@
+```markdown
 <div align="center">
 
 # ANKIT SINGH
@@ -118,5 +119,11 @@ focus_areas = {
     ],
     "open_to": ["Software Internships", "Backend Roles", "Applied AI / Research"],
 }
-07 / LET'S CONNECT
-Open to software, backend, and applied AI / research internships.
+
+```
+
+---
+
+## `07 / LET'S CONNECT`
+
+**Open to software, backend, and applied AI / research internships.**
