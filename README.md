@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 # ANKIT SINGH
@@ -119,8 +118,6 @@ focus_areas = {
     ],
     "open_to": ["Software Internships", "Backend Roles", "Applied AI / Research"],
 }
-
-```
 
 ---
 
