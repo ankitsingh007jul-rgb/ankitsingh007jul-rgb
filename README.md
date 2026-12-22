@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:312e81,100:4c1d95&height=200&section=header&text=ANKIT%20SINGH&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.TECH%20CCE%20%7C%20FULL-STACK%20%26%20APPLIED%20AI%20%7C%20PATENT%20APPLICANT&descAlignY=60&descSize=15" width="100%" />
+# ANKIT SINGH
+**B.Tech CCE | Full-Stack & Applied AI | Patent Applicant**
 
 ### Building web apps, REST APIs, database-backed systems & LLM-powered tools ✨
 
@@ -118,3 +118,5 @@ focus_areas = {
     ],
     "open_to": ["Software Internships", "Backend Roles", "Applied AI / Research"],
 }
+07 / LET'S CONNECT
+Open to software, backend, and applied AI / research internships.
