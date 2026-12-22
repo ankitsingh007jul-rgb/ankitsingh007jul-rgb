@@ -108,7 +108,7 @@ Responsive personal finance dashboard with client-side persistence.
 
 ## `06 / FOCUS & RESEARCH`
 
-```python
+python
 focus_areas = {
     "research": [
         "Applied AI & LLM-enabled tools",
@@ -124,3 +124,5 @@ focus_areas = {
 ## `07 / LET'S CONNECT`
 
 **Open to software, backend, and applied AI / research internships.**
+
+---
